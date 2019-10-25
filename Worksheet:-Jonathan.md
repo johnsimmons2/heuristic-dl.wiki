@@ -1,14 +1,4 @@
-# Iteration I.
 
-### Worksheet
-| Week  | Hours | Issue  | Description  | Evidence  |
-|---|---|---|---|---|
-|  Week 1. |   |   |   |   |
-|  Week 2. |   |   |   |   |
-|  Week 3. |   |   |   |   |
-|  Week 4. |   |   |   |   |
-|  Week 5. |   |   |   |   |
-|  SUM |   |   |   |   |   |
 
 # Iteration II.
 ### Worksheet
@@ -35,5 +25,3 @@
 * numerous research papers discovered and read
 * many hours of learning how to use keras/tensorflow
 * many hours brainstorming with Jan
-
-# Iteration III.
