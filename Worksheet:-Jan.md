@@ -18,6 +18,9 @@
 |SCA-16|Entropy Detection|Given code that has been classified line by line, detect the entropy with experimental weights|Jan|In Development|
 |SCA-11|Creating a proposed classification model|We need to have distinct categories for classifying lines of code|Jan|Review|
 ### Contribution Statistics
-
+* creating proposed method and creating presentation with the idea
+* 1 git commits
+* many hours of learning how to use tensorflow with Python
+* many hours brainstorming with Jonathan
 
 
