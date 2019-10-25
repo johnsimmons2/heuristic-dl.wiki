@@ -4,12 +4,11 @@
 
 | Week  | Hours | Issue  | Description  | Evidence  |
 |---|---|---|---|---|
-|  Week&nbsp;6. |  3.5 | [(SCA16)&nbsp;Entropy Detection](https://seer.ecs.baylor.edu/youtrack/issue/SCA-16)  | Given code that has been classified line by line, detect the entropy with experimental weights  | [e04fb2e](https://github.com/johnsimmons2/heuristic-dl/commit/e04fb2ec4a3d3799196e40e39139e533c14f0000)  |
-|  Week&nbsp;7. |  7 | [(SCA12)&nbsp;DL&nbsp;Model](https://seer.ecs.baylor.edu/youtrack/issue/SCA-12)  | Discover learning model that supports our system  | Wiki page  |
-|  Week&nbsp;8. |  5.5 | [(SCA11)&nbsp;Classification&nbsp;model](https://seer.ecs.baylor.edu/youtrack/issue/SCA-11)  | Creating a proposed classification model  |   |
-|          |  4.5 | [(SCA20)&nbsp;Filters](https://seer.ecs.baylor.edu/youtrack/issue/SCA-20) | Filtering input vectors. |
-|   | 5 |     |   Presentation II.     |  [a44de9b](https://github.com/johnsimmons2/heuristic-dl/commit/a44de9b727bcb8125e9a94171aae65b698982f34) |
-|  SUM | 25.5  |   |   |   |
+|  Week&nbsp;6. | 6 | [(SCA11)](https://seer.ecs.baylor.edu/youtrack/issue/SCA-11), [(SCA20)](https://seer.ecs.baylor.edu/youtrack/issue/SCA-20) | 
+|  Week&nbsp;7. |  7 | [(SCA12)](https://seer.ecs.baylor.edu/youtrack/issue/SCA-12)  | Preparing presentation and documentation, 2. phase, adding comments  |  [presentation](https://docs.google.com/presentation/d/1-T44Cxq7X52LERrXDD_uj5Xc_rssStv_TPEnBCTDnP4/edit?usp=sharing) |
+|  Week&nbsp;8. | 5 |[(SCA16)&nbsp;Entropy Detection](https://seer.ecs.baylor.edu/youtrack/issue/SCA-16) |  Exteded project to be able to use different algorithms, for instance entropy for our evaluation method | [e04fb2e](https://github.com/johnsimmons2/heuristic-dl/commit/e04fb2ec4a3d3799196e40e39139e533c14f0000)
+|      | 8 |  | Preparing presentation and documentation, 2. phase, adding comments | [presentation](https://docs.google.com/presentation/d/1-T44Cxq7X52LERrXDD_uj5Xc_rssStv_TPEnBCTDnP4/edit?usp=sharing) |
+|  SUM | 26  |   |   |   |
 
 ### Kanban Tasks
 |Code|Name|Description|Asigned To|Status|
