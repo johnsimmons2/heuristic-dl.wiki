@@ -8,6 +8,11 @@ Important links:
 
 Wiki links:
 
-*[Home (this page)](Home)
-*[Classification](Classification)
-*[Current and Future Areas of Research and Development][Current-and-Future-Areas-of-Research-and-Development]
+* [Home (this page)](Home)
+* [About](https://github.com/johnsimmons2/heuristic-dl/wiki/Heuristic-detection-of-interesting-code-segments-using-deep-learning)
+* [Classification](Classification)
+* [Current and Future Areas of Research and Development](Current-and-Future-Areas-of-Research-and-Development)
+
+Worksheets:
+* [Jonathan](https://github.com/johnsimmons2/heuristic-dl/wiki/Worksheet:-Jonathan)
+* [Jan](https://github.com/johnsimmons2/heuristic-dl/wiki/Worksheet:-Jan)
