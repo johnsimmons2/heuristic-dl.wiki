@@ -14,7 +14,7 @@
 ### Worksheet
 | Week  | Hours | Issue  | Description  | Evidence  |
 |---|---|---|---|---|
-|  Week 6. | 7.5 | SCA-10 | Initial theorizing of idea, brainstorming, collaboration with Jan and investigation of ML techniques. Created Python code to randomly create test data out of a dictionary of line types. |   |
+|  Week 6. | 7.5 | SCA-10       | Initial theorizing of idea, brainstorming, collaboration with Jan and investigation of ML techniques. Created Python code to randomly create test data out of a dictionary of line types. |   |
 |  Week 7. | 8 | SCA-20 | Was investigating methods of interpreting LoC as types of vectors, searching for related work material, preliminary experiment with naive classification types |   |
 |  Week 8. | 10 | SCA-11, SCA-6, SCA-13, SCA-14 | Proposing classification model, experimenting with neural network configurations, creating prototype, Generating random data for training instead of dictionary now with a slightly smarter predicate generator so the structure is predictable. |[8ce266c](https://github.com/johnsimmons2/heuristic-dl/commit/8ce266c4d9fa9b3d9a6930605a03e50a520d353f), [f09990d](https://github.com/johnsimmons2/heuristic-dl/commit/f09990d4713f3a4e33973e7d6eb3567ac7ba2069)|
 |  **_SUM:_** | **_25.5_** |   |   |   |   |
