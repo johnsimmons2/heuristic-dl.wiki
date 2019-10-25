@@ -8,4 +8,5 @@ Important links:
 
 Wiki links:
 
-[I'm a relative reference to a repository file](Home)
+[Home (this page)](Home)
+[Classification](Classification)
